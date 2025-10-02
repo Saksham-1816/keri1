@@ -1,0 +1,26 @@
+{
+  "dependencies": {
+    "@capacitor/android": "^7.4.3",
+    "@capacitor/cli": "^7.4.3",
+    "@capacitor/core": "^7.4.3",
+    "@evva/capacitor-secure-storage-plugin": "^4.0.4",
+    "android": "^0.0.8",
+    "buffer": "^6.0.3",
+    "cors": "^2.8.5",
+    "cross-fetch": "^4.1.0",
+    "crypto": "^1.0.1",
+    "express": "^5.1.0",
+    "signify-ts": "^0.3.0-rc1",
+    "tweetnacl": "^1.0.3"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.3",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.2"
+  },
+  "scripts": {
+    "dev": "ts-node src/index.ts",
+    "start": "ts-node src/index.ts"
+  }
+}
